@@ -1,0 +1,70 @@
+{
+  "view_name": "V_MERCHANT_EXPERIMENT_INSIGHTS",
+  "title": "Merchant Experiment Insights",
+  "description": "Experiment analytics for optimization and growth including A/B testing results, feature adoption, and experimentation insights",
+  "key_metrics": [
+    "total_experiments_participated",
+    "active_experiments",
+    "completed_experiments",
+    "total_assignments",
+    "control_assignments",
+    "treatment_assignments",
+    "total_kpi_days",
+    "avg_kpi_performance",
+    "control_kpi_days",
+    "control_avg_kpi",
+    "treatment_kpi_days",
+    "treatment_avg_kpi",
+    "total_guardrail_events",
+    "pause_events",
+    "resume_events",
+    "total_feature_flags",
+    "enabled_features",
+    "avg_feature_rollout",
+    "total_orders_during_experiments",
+    "revenue_during_experiments",
+    "avg_order_value_during_experiments",
+    "unique_customers_during_experiments",
+    "experiment_participation_level",
+    "treatment_allocation_pct",
+    "kpi_lift_pct",
+    "statistical_significance"
+  ],
+  "charts": [
+    "experiment_participation",
+    "treatment_vs_control",
+    "kpi_lift_analysis",
+    "statistical_significance",
+    "feature_adoption",
+    "experiment_impact",
+    "guardrail_monitoring",
+    "experiment_recommendations"
+  ],
+  "filters": [
+    "merchant_id",
+    "date_range",
+    "experiment_participation_level",
+    "statistical_significance"
+  ],
+  "refresh_frequency": "15 minutes",
+  "data_source": "merchant_growth.analytics.V_MERCHANT_EXPERIMENT_INSIGHTS",
+  "created_at": "2025-08-19T16:11:08.668253",
+  "ctes": [
+    "experiment_data",
+    "experiment_analysis"
+  ],
+  "analytics": [
+    "Experiment Participation and Assignment Analysis",
+    "Treatment vs Control Performance Comparison",
+    "KPI Lift Analysis and Statistical Significance",
+    "Feature Adoption and Rollout Monitoring",
+    "Guardrail Events and Safety Monitoring",
+    "Experiment Recommendations and Impact Assessment"
+  ],
+  "automation": {
+    "auto_refresh": true,
+    "auto_publish": true,
+    "notifications": true,
+    "comprehensive_coverage": true
+  }
+}

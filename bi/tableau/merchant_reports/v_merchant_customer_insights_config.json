@@ -1,0 +1,29 @@
+{
+  "view_name": "V_MERCHANT_CUSTOMER_INSIGHTS",
+  "title": "Merchant Customer Insights",
+  "description": "Customer behavior, preferences, and satisfaction",
+  "key_metrics": [
+    "customer_count",
+    "repeat_customer_rate",
+    "avg_rating",
+    "customer_lifetime_value"
+  ],
+  "charts": [
+    "customer_segments",
+    "rating_distribution",
+    "customer_retention"
+  ],
+  "filters": [
+    "merchant_id",
+    "date_range",
+    "customer_segment"
+  ],
+  "refresh_frequency": "15 minutes",
+  "data_source": "merchant_growth.analytics.V_MERCHANT_CUSTOMER_INSIGHTS",
+  "created_at": "2025-08-19T16:05:19.197978",
+  "automation": {
+    "auto_refresh": true,
+    "auto_publish": true,
+    "notifications": true
+  }
+}

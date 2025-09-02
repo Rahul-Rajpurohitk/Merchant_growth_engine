@@ -1,0 +1,29 @@
+{
+  "view_name": "V_MERCHANT_OPERATIONAL_METRICS",
+  "title": "Merchant Operational Metrics",
+  "description": "Delivery performance, preparation times, and efficiency",
+  "key_metrics": [
+    "avg_prep_time",
+    "delivery_success_rate",
+    "order_accuracy",
+    "response_time"
+  ],
+  "charts": [
+    "prep_time_trend",
+    "delivery_performance",
+    "operational_efficiency"
+  ],
+  "filters": [
+    "merchant_id",
+    "date_range",
+    "delivery_zone"
+  ],
+  "refresh_frequency": "15 minutes",
+  "data_source": "merchant_growth.analytics.V_MERCHANT_OPERATIONAL_METRICS",
+  "created_at": "2025-08-19T16:05:19.198101",
+  "automation": {
+    "auto_refresh": true,
+    "auto_publish": true,
+    "notifications": true
+  }
+}

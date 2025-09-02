@@ -1,0 +1,20 @@
+# Tableau Server Client for Python
+tableauserverclient>=0.19.0
+
+# Snowflake Connector for Python
+snowflake-connector-python>=3.0.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Logging and utilities
+colorlog>=6.7.0
+
+# Type hints support
+typing-extensions>=4.5.0
+
+# Optional: For enhanced logging
+rich>=13.0.0
+
+# Optional: For configuration validation
+pydantic>=2.0.0

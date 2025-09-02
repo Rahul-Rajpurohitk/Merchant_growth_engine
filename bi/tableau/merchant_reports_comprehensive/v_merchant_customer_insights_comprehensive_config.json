@@ -1,0 +1,69 @@
+{
+  "view_name": "V_MERCHANT_CUSTOMER_INSIGHTS",
+  "title": "Merchant Customer Insights",
+  "description": "Deep customer analytics including segmentation, behavior patterns, RFM analysis, and retention insights",
+  "key_metrics": [
+    "total_orders",
+    "completed_orders",
+    "canceled_orders",
+    "total_spent",
+    "avg_order_value",
+    "max_order_value",
+    "min_order_value",
+    "customer_lifetime_days",
+    "avg_days_between_orders",
+    "days_since_last_order",
+    "orders_7d",
+    "orders_30d",
+    "orders_90d",
+    "orders_365d",
+    "total_ratings_given",
+    "avg_rating_given",
+    "positive_ratings_given",
+    "recency_score",
+    "frequency_score",
+    "monetary_score",
+    "rfm_score",
+    "customer_segment",
+    "lifetime_value_category",
+    "retention_probability"
+  ],
+  "charts": [
+    "customer_segments",
+    "rfm_analysis",
+    "behavior_patterns",
+    "order_frequency",
+    "spending_patterns",
+    "rating_behavior",
+    "retention_analysis",
+    "customer_lifetime_value"
+  ],
+  "filters": [
+    "merchant_id",
+    "date_range",
+    "customer_segment",
+    "rfm_score",
+    "lifetime_value_category"
+  ],
+  "refresh_frequency": "15 minutes",
+  "data_source": "merchant_growth.analytics.V_MERCHANT_CUSTOMER_INSIGHTS",
+  "created_at": "2025-08-19T16:11:08.667796",
+  "ctes": [
+    "customer_behavior",
+    "customer_segments"
+  ],
+  "analytics": [
+    "RFM Analysis (Recency, Frequency, Monetary)",
+    "Customer Segmentation and Behavior Patterns",
+    "Order Timing and Frequency Analysis",
+    "Spending Patterns and Value Analysis",
+    "Rating Behavior and Satisfaction",
+    "Customer Lifetime Value and Retention Probability"
+  ],
+  "automation": {
+    "auto_refresh": true,
+    "auto_publish": true,
+    "notifications": true,
+    "comprehensive_coverage": true
+  }
+}

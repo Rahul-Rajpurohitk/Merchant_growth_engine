@@ -1,0 +1,69 @@
+{
+  "view_name": "V_MERCHANT_COMPETITIVE_INTELLIGENCE",
+  "title": "Merchant Competitive Intelligence",
+  "description": "Competitive analysis for market positioning including market share, pricing strategy, and competitive insights",
+  "key_metrics": [
+    "merchant_orders",
+    "merchant_revenue",
+    "merchant_avg_order_value",
+    "merchant_unique_customers",
+    "merchant_cancellations",
+    "merchant_positive_orders",
+    "merchant_avg_rating",
+    "merchant_total_ratings",
+    "merchant_menu_items",
+    "merchant_avg_item_price",
+    "merchant_popular_items",
+    "merchant_avg_delivery_time",
+    "merchant_avg_delivery_fee",
+    "market_share_pct",
+    "revenue_rank_in_market",
+    "order_volume_rank_in_market",
+    "rating_rank_in_market",
+    "competitive_position",
+    "pricing_strategy",
+    "delivery_advantage",
+    "quality_advantage"
+  ],
+  "charts": [
+    "market_share_analysis",
+    "competitive_positioning",
+    "pricing_comparison",
+    "quality_benchmarks",
+    "delivery_performance_comparison",
+    "market_rankings",
+    "competitive_advantages",
+    "market_opportunities"
+  ],
+  "filters": [
+    "merchant_id",
+    "date_range",
+    "cuisine_type",
+    "city",
+    "state",
+    "competitive_position"
+  ],
+  "refresh_frequency": "15 minutes",
+  "data_source": "merchant_growth.analytics.V_MERCHANT_COMPETITIVE_INTELLIGENCE",
+  "created_at": "2025-08-19T16:11:08.668149",
+  "ctes": [
+    "market_analysis",
+    "market_totals",
+    "cuisine_analysis",
+    "competitive_analysis"
+  ],
+  "analytics": [
+    "Market Share Analysis and Competitive Positioning",
+    "Revenue and Order Volume Rankings",
+    "Pricing Strategy and Price Positioning",
+    "Quality Benchmarks and Rating Comparisons",
+    "Delivery Performance and Service Advantages",
+    "Competitive Advantages and Market Opportunities"
+  ],
+  "automation": {
+    "auto_refresh": true,
+    "auto_publish": true,
+    "notifications": true,
+    "comprehensive_coverage": true
+  }
+}

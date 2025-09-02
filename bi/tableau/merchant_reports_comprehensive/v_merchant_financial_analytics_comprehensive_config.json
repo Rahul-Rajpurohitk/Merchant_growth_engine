@@ -1,0 +1,65 @@
+{
+  "view_name": "V_MERCHANT_FINANCIAL_ANALYTICS",
+  "title": "Merchant Financial Analytics",
+  "description": "Comprehensive financial analytics including revenue analysis, profitability, cost optimization, and financial health insights",
+  "key_metrics": [
+    "gross_revenue",
+    "net_revenue",
+    "total_discounts",
+    "total_delivery_fees",
+    "total_taxes",
+    "total_cm_revenue",
+    "delivery_costs",
+    "promotional_costs",
+    "profit_margin_pct",
+    "cm_margin_pct",
+    "discount_rate_pct",
+    "revenue_per_order",
+    "revenue_per_customer",
+    "revenue_per_menu_item",
+    "order_growth_pct",
+    "revenue_growth_pct",
+    "unique_customers",
+    "orders_per_customer",
+    "avg_menu_item_price",
+    "avg_delivery_fee"
+  ],
+  "charts": [
+    "revenue_breakdown",
+    "profitability_analysis",
+    "cost_structure",
+    "growth_trends",
+    "customer_value_analysis",
+    "menu_financial_performance",
+    "delivery_zone_financials",
+    "financial_health_categories"
+  ],
+  "filters": [
+    "merchant_id",
+    "date_range",
+    "cuisine_type",
+    "pricing_tier",
+    "financial_health"
+  ],
+  "refresh_frequency": "15 minutes",
+  "data_source": "merchant_growth.analytics.V_MERCHANT_FINANCIAL_ANALYTICS",
+  "created_at": "2025-08-19T16:11:08.667701",
+  "ctes": [
+    "financial_metrics",
+    "financial_analysis"
+  ],
+  "analytics": [
+    "Revenue Decomposition (Gross, Net, Discounts, Fees, Taxes)",
+    "Profitability Analysis and Margin Calculations",
+    "Cost Structure Analysis (Delivery, Promotional)",
+    "Customer Value and Revenue Efficiency",
+    "Menu Financial Performance and Pricing Analysis",
+    "Financial Health Categories and Recommendations"
+  ],
+  "automation": {
+    "auto_refresh": true,
+    "auto_publish": true,
+    "notifications": true,
+    "comprehensive_coverage": true
+  }
+}

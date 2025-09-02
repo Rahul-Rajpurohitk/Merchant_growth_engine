@@ -1,0 +1,65 @@
+{
+  "view_name": "V_MERCHANT_DASHBOARD_OVERVIEW",
+  "title": "Merchant Dashboard Overview",
+  "description": "Comprehensive merchant performance dashboard with key KPIs, growth metrics, and business health scoring",
+  "key_metrics": [
+    "orders_30d",
+    "revenue_30d",
+    "avg_order_value_30d",
+    "unique_customers_30d",
+    "order_growth_pct",
+    "revenue_growth_pct",
+    "customer_growth_pct",
+    "total_orders_all_time",
+    "total_revenue_all_time",
+    "total_unique_customers",
+    "cancellation_rate_pct",
+    "satisfaction_rate_pct",
+    "sla_violation_rate_pct",
+    "avg_customer_rating",
+    "rating_satisfaction_pct",
+    "photo_coverage_pct",
+    "popular_item_ratio_pct",
+    "business_health_score"
+  ],
+  "charts": [
+    "performance_trends",
+    "growth_analysis",
+    "quality_metrics",
+    "menu_performance",
+    "customer_satisfaction",
+    "operational_efficiency",
+    "business_health_distribution",
+    "action_items_breakdown"
+  ],
+  "filters": [
+    "merchant_id",
+    "date_range",
+    "cuisine_type",
+    "city",
+    "state",
+    "performance_category",
+    "growth_status"
+  ],
+  "refresh_frequency": "15 minutes",
+  "data_source": "merchant_growth.analytics.V_MERCHANT_DASHBOARD_OVERVIEW",
+  "created_at": "2025-08-19T16:11:08.667583",
+  "ctes": [
+    "merchant_performance",
+    "merchant_rankings"
+  ],
+  "analytics": [
+    "Current vs Previous Period Growth Analysis",
+    "Business Health Scoring (0-100)",
+    "Performance Rankings and Categories",
+    "Quality Metrics and SLA Monitoring",
+    "Menu Quality and Photo Coverage",
+    "Action Items and Growth Opportunities"
+  ],
+  "automation": {
+    "auto_refresh": true,
+    "auto_publish": true,
+    "notifications": true,
+    "comprehensive_coverage": true
+  }
+}

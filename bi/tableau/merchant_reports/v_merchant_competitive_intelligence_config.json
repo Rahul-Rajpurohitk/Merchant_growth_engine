@@ -1,0 +1,29 @@
+{
+  "view_name": "V_MERCHANT_COMPETITIVE_INTELLIGENCE",
+  "title": "Merchant Competitive Intelligence",
+  "description": "Market positioning, competitive analysis, and strategy",
+  "key_metrics": [
+    "market_position",
+    "competitive_advantage",
+    "pricing_strategy",
+    "differentiation"
+  ],
+  "charts": [
+    "market_positioning",
+    "competitive_landscape",
+    "strategic_insights"
+  ],
+  "filters": [
+    "merchant_id",
+    "date_range",
+    "market_segment"
+  ],
+  "refresh_frequency": "15 minutes",
+  "data_source": "merchant_growth.analytics.V_MERCHANT_COMPETITIVE_INTELLIGENCE",
+  "created_at": "2025-08-19T16:05:19.198487",
+  "automation": {
+    "auto_refresh": true,
+    "auto_publish": true,
+    "notifications": true
+  }
+}

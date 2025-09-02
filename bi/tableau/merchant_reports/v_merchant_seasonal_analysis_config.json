@@ -1,0 +1,29 @@
+{
+  "view_name": "V_MERCHANT_SEASONAL_ANALYSIS",
+  "title": "Merchant Seasonal Analysis",
+  "description": "Seasonal patterns, peak periods, and forecasting",
+  "key_metrics": [
+    "seasonal_variance",
+    "peak_performance",
+    "demand_forecast",
+    "seasonal_opportunities"
+  ],
+  "charts": [
+    "seasonal_patterns",
+    "peak_periods",
+    "demand_forecasting"
+  ],
+  "filters": [
+    "merchant_id",
+    "date_range",
+    "season"
+  ],
+  "refresh_frequency": "15 minutes",
+  "data_source": "merchant_growth.analytics.V_MERCHANT_SEASONAL_ANALYSIS",
+  "created_at": "2025-08-19T16:05:19.198414",
+  "automation": {
+    "auto_refresh": true,
+    "auto_publish": true,
+    "notifications": true
+  }
+}

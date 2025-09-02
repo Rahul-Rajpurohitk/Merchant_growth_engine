@@ -1,0 +1,70 @@
+{
+  "view_name": "V_MERCHANT_MENU_OPTIMIZATION",
+  "title": "Merchant Menu Optimization",
+  "description": "Menu performance analytics for optimization including item popularity, pricing analysis, and menu engineering insights",
+  "key_metrics": [
+    "times_ordered",
+    "total_quantity_sold",
+    "avg_quantity_per_order",
+    "total_revenue_generated",
+    "avg_price_paid",
+    "unique_customers_ordered",
+    "total_orders_with_item",
+    "total_ratings",
+    "avg_rating",
+    "positive_ratings",
+    "total_assets",
+    "primary_photos",
+    "first_ordered_date",
+    "last_ordered_date",
+    "item_lifetime_days",
+    "orders_7d",
+    "orders_30d",
+    "orders_90d",
+    "conversion_rate_pct",
+    "revenue_per_order",
+    "revenue_per_unit",
+    "popularity_level",
+    "revenue_category",
+    "rating_performance",
+    "photo_coverage_pct"
+  ],
+  "charts": [
+    "item_popularity",
+    "revenue_performance",
+    "pricing_analysis",
+    "conversion_rates",
+    "rating_distribution",
+    "photo_coverage",
+    "menu_optimization_recommendations",
+    "item_performance_categories"
+  ],
+  "filters": [
+    "merchant_id",
+    "date_range",
+    "category",
+    "popularity_level",
+    "revenue_category"
+  ],
+  "refresh_frequency": "15 minutes",
+  "data_source": "merchant_growth.analytics.V_MERCHANT_MENU_OPTIMIZATION",
+  "created_at": "2025-08-19T16:11:08.668018",
+  "ctes": [
+    "menu_performance",
+    "menu_analytics"
+  ],
+  "analytics": [
+    "Item Popularity and Order Frequency Analysis",
+    "Revenue Performance and Pricing Optimization",
+    "Conversion Rate Analysis and Menu Engineering",
+    "Rating Performance and Customer Satisfaction",
+    "Photo Coverage and Visual Appeal Analysis",
+    "Menu Optimization Recommendations and Categories"
+  ],
+  "automation": {
+    "auto_refresh": true,
+    "auto_publish": true,
+    "notifications": true,
+    "comprehensive_coverage": true
+  }
+}

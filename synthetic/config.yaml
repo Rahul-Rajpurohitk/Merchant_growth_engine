@@ -1,0 +1,28 @@
+aws:
+  region: us-east-1
+  s3_bucket: grubhub-merchant-datalake-prod
+  s3_prefix: raw
+
+data:
+  tz: America/New_York
+  cuisines: [pizza, asian, mexican, indian, burgers, cafe, mediterranean, healthy, dessert]
+  price_tiers: [low, mid, high]
+  markets: [nyc, bos, chi, sf, la, phl, dal, mia]
+  days_back_default: 28
+  max_menu_items_per_merchant: 60
+  hero_items_top_k: 20
+  target_rows_per_file: 20000
+  seed: 42
+
+effects:
+  view_to_order_cvr: 0.08
+  add_to_cart_rate: 0.18
+  photo_coverage_uplift: 0.06
+  reliability_late_cap: 0.06
+  promo_lift_rel: 0.12
+  late_to_refund_prob: 0.05
+  bad_experience_to_low_rating_prob: 0.18
+
+io:
+  file_format: parquet
+  local_tmp_dir: ./_synthetic_tmp

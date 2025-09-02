@@ -1,0 +1,29 @@
+{
+  "view_name": "V_MERCHANT_PERFORMANCE_COMPARISON",
+  "title": "Merchant Performance Comparison",
+  "description": "Benchmarking against peers and market standards",
+  "key_metrics": [
+    "performance_rank",
+    "market_percentile",
+    "competitive_position",
+    "improvement_areas"
+  ],
+  "charts": [
+    "performance_benchmark",
+    "competitive_analysis",
+    "improvement_trends"
+  ],
+  "filters": [
+    "merchant_id",
+    "date_range",
+    "comparison_group"
+  ],
+  "refresh_frequency": "15 minutes",
+  "data_source": "merchant_growth.analytics.V_MERCHANT_PERFORMANCE_COMPARISON",
+  "created_at": "2025-08-19T16:05:19.198330",
+  "automation": {
+    "auto_refresh": true,
+    "auto_publish": true,
+    "notifications": true
+  }
+}

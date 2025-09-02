@@ -1,0 +1,73 @@
+{
+  "report_date": "2025-08-18T16:47:58.212223",
+  "execution_summary": {
+    "total_analyses": 5,
+    "successful_analyses": 5,
+    "snowflake_connected": false,
+    "data_source": "synthetic"
+  },
+  "key_insights": {
+    "power_analysis": {
+      "sample_size_needed": 12637,
+      "mde_achievable": 0.005374372281709246
+    },
+    "ab_test": {
+      "lift_absolute": 0.006999999999999992,
+      "lift_relative": 0.08235294117647049,
+      "is_significant": "False"
+    },
+    "merchant_analysis": {
+      "total_revenue": 1481576.6199254964,
+      "avg_conversion_rate": 2.383494265056449,
+      "top_performers": [
+        {
+          "merchant_id": "merchant_094",
+          "revenue": 42882.067682996436,
+          "conv_rate": 7.469565217391304
+        },
+        {
+          "merchant_id": "merchant_068",
+          "revenue": 41506.98739219299,
+          "conv_rate": 2.7815384615384615
+        },
+        {
+          "merchant_id": "merchant_061",
+          "revenue": 35324.42463582673,
+          "conv_rate": 1.1753048780487805
+        },
+        {
+          "merchant_id": "merchant_010",
+          "revenue": 34694.67984960342,
+          "conv_rate": 6.435114503816794
+        },
+        {
+          "merchant_id": "merchant_025",
+          "revenue": 32376.013234211474,
+          "conv_rate": 1.5149700598802396
+        }
+      ]
+    },
+    "uplift_analysis": {
+      "treatment_effect": 0.029126213592232997,
+      "positive_uplift_count": 778
+    },
+    "did_analysis": {
+      "treatment_effect": 0.019541801969073472,
+      "is_significant": "False"
+    }
+  },
+  "recommendations": [
+    "Scale experiments with larger sample sizes for statistical significance",
+    "Implement targeted merchant optimization based on uplift scores",
+    "Monitor long-term treatment effects using DiD methodology",
+    "Focus on top-performing merchants for revenue optimization",
+    "Consider CUPED variance reduction for more efficient experiments"
+  ],
+  "next_steps": [
+    "Connect to real Snowflake data for production analysis",
+    "Implement automated scheduling for regular analysis runs",
+    "Create Tableau dashboards for real-time monitoring",
+    "Set up alerting for significant results",
+    "Scale analysis to full merchant dataset"
+  ]
+}

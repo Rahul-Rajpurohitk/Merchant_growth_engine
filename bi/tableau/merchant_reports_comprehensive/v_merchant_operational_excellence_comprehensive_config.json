@@ -1,0 +1,72 @@
+{
+  "view_name": "V_MERCHANT_OPERATIONAL_EXCELLENCE",
+  "title": "Merchant Operational Excellence",
+  "description": "Operational analytics for efficiency optimization including delivery performance, business hours, and operational insights",
+  "key_metrics": [
+    "total_orders",
+    "completed_orders",
+    "canceled_orders",
+    "total_revenue",
+    "avg_order_value",
+    "unique_customers",
+    "orders_per_customer",
+    "avg_delivery_time",
+    "late_deliveries",
+    "sla_violations",
+    "avg_delivery_distance",
+    "days_open_per_week",
+    "avg_open_days_ratio",
+    "avg_order_hour",
+    "most_common_order_day",
+    "most_common_order_hour",
+    "positive_orders",
+    "avg_customer_rating",
+    "total_ratings",
+    "delivery_zones_served",
+    "avg_delivery_fee",
+    "total_menu_items",
+    "cancellation_rate_pct",
+    "satisfaction_rate_pct",
+    "late_delivery_rate_pct",
+    "sla_violation_rate_pct",
+    "delivery_efficiency_min_per_mile"
+  ],
+  "charts": [
+    "delivery_performance",
+    "operational_efficiency",
+    "business_hours_analysis",
+    "order_timing_patterns",
+    "quality_metrics",
+    "zone_performance",
+    "operational_categories",
+    "efficiency_analysis"
+  ],
+  "filters": [
+    "merchant_id",
+    "date_range",
+    "delivery_zone",
+    "operational_category",
+    "delivery_performance"
+  ],
+  "refresh_frequency": "15 minutes",
+  "data_source": "merchant_growth.analytics.V_MERCHANT_OPERATIONAL_EXCELLENCE",
+  "created_at": "2025-08-19T16:11:08.667885",
+  "ctes": [
+    "operational_metrics",
+    "operational_analysis"
+  ],
+  "analytics": [
+    "Delivery Performance and SLA Monitoring",
+    "Business Hours Optimization Analysis",
+    "Order Timing Patterns and Peak Hours",
+    "Quality Metrics and Customer Satisfaction",
+    "Zone Performance and Delivery Efficiency",
+    "Operational Categories and Improvement Areas"
+  ],
+  "automation": {
+    "auto_refresh": true,
+    "auto_publish": true,
+    "notifications": true,
+    "comprehensive_coverage": true
+  }
+}

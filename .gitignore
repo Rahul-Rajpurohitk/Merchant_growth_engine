@@ -1,0 +1,98 @@
+# =====================================================
+# GRUBHUB MERCHANT GROWTH PLATFORM - GITIGNORE
+# =====================================================
+
+# 🔒 SECURITY CRITICAL: Files containing REAL credentials
+envs/config.env
+bi/tableau/config/tableau.env
+bi/tableau/config/tableau.env.example
+envs/config.json
+bi/tableau/config/automation_config.json
+
+# 🔒 Tableau Data Sources (may contain embedded credentials)
+bi/tableau/merchant_data_sources_only/*.tds
+bi/tableau/data_sources/*.tds
+*.tds
+
+# 🔒 Credential Files
+*.env
+!*.env.example
+*credentials*
+*secret*
+*password*
+
+# 🔒 Airflow Configuration (contains secrets and connection info)
+airflow/airflow.cfg
+airflow/simple_auth_manager_passwords.json*
+
+# Log Files (contain connection information and sensitive data)
+*.log
+logs/
+tableau_*.log
+
+# Python Cache and Virtual Environment
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.venv/
+venv/
+ENV/
+env/
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Data Files (large and not needed in repo)
+synthetic_data/
+complete_dataset/
+tableau_extracts/
+
+# Airflow Local Files
+airflow/airflow.db
+airflow/airflow.db-shm
+airflow/airflow.db-wal
+airflow/logs/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Local Configuration Overrides
+local_config/
+local.env

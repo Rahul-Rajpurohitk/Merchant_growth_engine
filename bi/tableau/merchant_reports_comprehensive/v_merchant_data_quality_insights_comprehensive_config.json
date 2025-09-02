@@ -1,0 +1,82 @@
+{
+  "view_name": "V_MERCHANT_DATA_QUALITY_INSIGHTS",
+  "title": "Merchant Data Quality Insights",
+  "description": "Data quality analytics for reliability including data freshness, completeness, and quality monitoring",
+  "key_metrics": [
+    "latest_order_timestamp",
+    "hours_since_last_order",
+    "latest_rating_timestamp",
+    "hours_since_last_rating",
+    "latest_delivery_event",
+    "hours_since_last_delivery_event",
+    "total_orders",
+    "complete_orders",
+    "orders_with_valid_amounts",
+    "orders_with_timestamps",
+    "total_ratings",
+    "valid_ratings",
+    "ratings_with_text",
+    "total_menu_items",
+    "menu_items_with_names",
+    "menu_items_with_prices",
+    "menu_items_with_photos",
+    "total_delivery_events",
+    "events_with_delivery_times",
+    "events_with_distances",
+    "total_customers",
+    "customers_with_emails",
+    "customers_with_phones",
+    "total_business_hours",
+    "complete_business_hours",
+    "order_data_freshness",
+    "rating_data_freshness",
+    "delivery_data_freshness",
+    "order_completeness_pct",
+    "order_amount_completeness_pct",
+    "order_timestamp_completeness_pct",
+    "rating_completeness_pct",
+    "menu_completeness_pct",
+    "delivery_completeness_pct",
+    "customer_completeness_pct",
+    "business_hours_completeness_pct",
+    "overall_data_quality_score",
+    "data_quality_category"
+  ],
+  "charts": [
+    "data_freshness_analysis",
+    "completeness_metrics",
+    "quality_distribution",
+    "data_quality_trends",
+    "quality_by_category",
+    "quality_recommendations",
+    "data_health_monitoring",
+    "quality_improvement_areas"
+  ],
+  "filters": [
+    "merchant_id",
+    "date_range",
+    "data_quality_category",
+    "data_freshness"
+  ],
+  "refresh_frequency": "15 minutes",
+  "data_source": "merchant_growth.analytics.V_MERCHANT_DATA_QUALITY_INSIGHTS",
+  "created_at": "2025-08-19T16:11:08.668365",
+  "ctes": [
+    "data_quality_metrics",
+    "data_quality_analysis"
+  ],
+  "analytics": [
+    "Data Freshness Analysis and Timeliness Monitoring",
+    "Data Completeness Metrics and Coverage Analysis",
+    "Data Quality Scoring and Categorization",
+    "Quality Trends and Improvement Tracking",
+    "Data Health Monitoring and Alerting",
+    "Quality Recommendations and Improvement Areas"
+  ],
+  "automation": {
+    "auto_refresh": true,
+    "auto_publish": true,
+    "notifications": true,
+    "comprehensive_coverage": true
+  }
+}

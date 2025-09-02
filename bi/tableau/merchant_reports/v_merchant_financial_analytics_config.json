@@ -1,0 +1,29 @@
+{
+  "view_name": "V_MERCHANT_FINANCIAL_ANALYTICS",
+  "title": "Merchant Financial Analytics",
+  "description": "Revenue, profitability, and financial performance",
+  "key_metrics": [
+    "total_revenue",
+    "profit_margin",
+    "avg_order_value",
+    "revenue_growth"
+  ],
+  "charts": [
+    "revenue_trend",
+    "profit_margin_analysis",
+    "pricing_impact"
+  ],
+  "filters": [
+    "merchant_id",
+    "date_range",
+    "pricing_tier"
+  ],
+  "refresh_frequency": "15 minutes",
+  "data_source": "merchant_growth.analytics.V_MERCHANT_FINANCIAL_ANALYTICS",
+  "created_at": "2025-08-19T16:05:19.197897",
+  "automation": {
+    "auto_refresh": true,
+    "auto_publish": true,
+    "notifications": true
+  }
+}
